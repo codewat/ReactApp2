@@ -1,0 +1,52 @@
+/* src/app/globals.css */
+:root {
+  /* Color Palette - Zen/Modern Theme */
+
+  --bg-color: #f1f2f6;       /* Light grey background */
+  --card-dark-bg: #1e272e;   /* Dark slate for boxes */
+  --text-on-dark: #ffffff;   /* White text for visibility */
+  --text-muted-dark: #ced4da;/* Light grey for descriptions */
+}
+.dark-card {
+  background-color: var(--card-dark-bg) !important;
+  color: var(--text-on-dark) !important;
+  border-radius: 15px !important;
+  transition: transform 0.3s ease;
+}
+.dark-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2) !important;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.card {
+  border: none !important;
+  transition: transform 0.3s ease, shadow 0.3s ease;
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Consistent Headers */
+h1, h2, h3 {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary-color) !important;
+}
